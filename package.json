@@ -1,0 +1,20 @@
+{
+  "name": "mongodb-flexible-profiles",
+  "version": "1.0.0",
+  "description": "User Profiles API using MongoDB demonstrating flexible document schema",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "seed": "node src/seed.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "mongodb": "^6.10.0",
+    "morgan": "^1.10.0"
+  }
+}
+
+
